@@ -1,0 +1,529 @@
+{
+  "scale_1B": 0.975,
+  "mape_1B": 5.189591153502685,
+  "mape_1M": 4.553959920578236,
+  "mape_100k": 3.766207753867378,
+  "sim_ham_1B": {
+    "Alprazolam": 50.4075,
+    "Clonazepam": 51.870000000000005,
+    "Diazepam": 48.652499999999996,
+    "Lorazepam": 51.967499999999994,
+    "Escitalopram": 48.652499999999996,
+    "Sertralina": 42.802499999999995,
+    "Paroxetina": 44.9475,
+    "Fluoxetina": 41.4375,
+    "Venlafaxina": 49.0425,
+    "Duloxetina": 44.85,
+    "Buspirona": 40.949999999999996,
+    "Propranolol": 34.71,
+    "Pregabalina": 43.68,
+    "Olanzapina": 31.005,
+    "Quetiapina": 34.027499999999996,
+    "Aripiprazol": 31.2,
+    "Mirtazapina": 41.925,
+    "Bupropiona": 40.56,
+    "Hidroxizina": 41.2425,
+    "Fenelzina": 47.385
+  },
+  "real_ham": {
+    "Alprazolam": 55,
+    "Clonazepam": 54,
+    "Diazepam": 52,
+    "Lorazepam": 53,
+    "Escitalopram": 50,
+    "Sertralina": 48,
+    "Paroxetina": 49,
+    "Fluoxetina": 46,
+    "Venlafaxina": 52,
+    "Duloxetina": 51,
+    "Buspirona": 42,
+    "Propranolol": 38,
+    "Pregabalina": 44,
+    "Olanzapina": 30,
+    "Quetiapina": 35,
+    "Aripiprazol": 32,
+    "Mirtazapina": 45,
+    "Bupropiona": 40,
+    "Hidroxizina": 43,
+    "Fenelzina": 47
+  },
+  "top5": [
+    {
+      "nome": "Magnésio + Vitamina",
+      "n": 2,
+      "ham": 63.800000000000004,
+      "ham50": 73.5,
+      "health": 96,
+      "custo": 40,
+      "mg": 250,
+      "comps": [
+        [
+          "Magnésio Bisglicinato",
+          "Puravita/Equaliv 550mg (=100mg Mg puro)",
+          100,
+          200,
+          28
+        ],
+        [
+          "Vitamina B6 (Piridoxina)",
+          "B6 40mg Sundown / 50mg Now",
+          40,
+          50,
+          12
+        ]
+      ]
+    },
+    {
+      "nome": "Magnésio + Taurina",
+      "n": 2,
+      "ham": 63.800000000000004,
+      "ham50": 73.5,
+      "health": 93.75999999999999,
+      "custo": 41,
+      "mg": 1200,
+      "comps": [
+        [
+          "Magnésio Dimalato 200mg",
+          "Mg Dimalato 200mg puro (1000mg sal)",
+          200,
+          200,
+          26
+        ],
+        [
+          "Taurina",
+          "Taurina 500mg Now / Growth 1000mg",
+          500,
+          1000,
+          15
+        ]
+      ]
+    },
+    {
+      "nome": "Magnésio + Glicina",
+      "n": 2,
+      "ham": 63.800000000000004,
+      "ham50": 73.5,
+      "health": 93.75999999999999,
+      "custo": 44,
+      "mg": 1200,
+      "comps": [
+        [
+          "Magnésio Dimalato 200mg",
+          "Mg Dimalato 200mg puro (1000mg sal)",
+          200,
+          200,
+          26
+        ],
+        [
+          "Glicina",
+          "Glicina 500mg Growth / 1000mg Now",
+          500,
+          1000,
+          18
+        ]
+      ]
+    },
+    {
+      "nome": "L-Teanina + Taurina",
+      "n": 2,
+      "ham": 63.800000000000004,
+      "ham50": 73.5,
+      "health": 93.11999999999999,
+      "custo": 50,
+      "mg": 1400,
+      "comps": [
+        [
+          "L-Teanina",
+          "Suntheanine 200mg Now",
+          200,
+          400,
+          35
+        ],
+        [
+          "Taurina",
+          "Taurina 500mg Now / Growth 1000mg",
+          500,
+          1000,
+          15
+        ]
+      ]
+    },
+    {
+      "nome": "L-Teanina + Glicina",
+      "n": 2,
+      "ham": 63.800000000000004,
+      "ham50": 73.5,
+      "health": 93.11999999999999,
+      "custo": 53,
+      "mg": 1400,
+      "comps": [
+        [
+          "L-Teanina",
+          "Suntheanine 200mg Now",
+          200,
+          400,
+          35
+        ],
+        [
+          "Glicina",
+          "Glicina 500mg Growth / 1000mg Now",
+          500,
+          1000,
+          18
+        ]
+      ]
+    }
+  ],
+  "compostos_50": [
+    [
+      "Magnésio Bisglicinato",
+      "Puravita/Equaliv 550mg (=100mg Mg puro)",
+      100,
+      200,
+      28
+    ],
+    [
+      "Vitamina B6 (Piridoxina)",
+      "B6 40mg Sundown / 50mg Now",
+      40,
+      50,
+      12
+    ],
+    [
+      "L-Teanina",
+      "Suntheanine 200mg Now",
+      200,
+      400,
+      35
+    ],
+    [
+      "Glicina",
+      "Glicina 500mg Growth / 1000mg Now",
+      500,
+      1000,
+      18
+    ],
+    [
+      "Taurina",
+      "Taurina 500mg Now / Growth 1000mg",
+      500,
+      1000,
+      15
+    ],
+    [
+      "Vitamina D3 2000UI",
+      "D3 2000 UI Sundown/Equaliv (50mcg)",
+      0.05,
+      0.05,
+      16
+    ],
+    [
+      "Zinco Picolinato",
+      "Zinco 15mg Equaliv / 22mg Now",
+      15,
+      15,
+      14
+    ],
+    [
+      "Ômega-3 EPA/DHA 1000mg",
+      "Ômega-3 1000mg Puravita (540 EPA/360 DHA)",
+      1000,
+      1000,
+      32
+    ],
+    [
+      "Ashwagandha KSM-66",
+      "KSM-66 300mg Vitafor/Now",
+      300,
+      600,
+      38
+    ],
+    [
+      "Bacopa monnieri 50%",
+      "Bacopa 300mg Synapsa 50% bacosídeos",
+      300,
+      300,
+      42
+    ],
+    [
+      "Rhodiola rosea 3%",
+      "Rhodiola 400mg 3% rosavins",
+      400,
+      400,
+      36
+    ],
+    [
+      "Lion's Mane (Juba de Leão)",
+      "Lion's Mane 500mg Now/Vitafor",
+      500,
+      1000,
+      48
+    ],
+    [
+      "NAC (N-Acetilcisteína)",
+      "NAC 600mg Now/Sundown",
+      600,
+      600,
+      30
+    ],
+    [
+      "Curcumina 95% + Piperina",
+      "Curcumina 500mg 95% + 5mg piperina",
+      500,
+      500,
+      28
+    ],
+    [
+      "Trans-Resveratrol",
+      "Resveratrol 100mg Now",
+      100,
+      100,
+      32
+    ],
+    [
+      "CoQ10 Ubiquinol",
+      "CoQ10 100mg Kaneka Ubiquinol",
+      100,
+      100,
+      55
+    ],
+    [
+      "Inositol",
+      "Inositol 500mg Now",
+      500,
+      1000,
+      34
+    ],
+    [
+      "GABA (PharmaGABA)",
+      "GABA 250mg Now",
+      250,
+      500,
+      26
+    ],
+    [
+      "Passiflora incarnata",
+      "Passiflora 400mg Equaliv",
+      400,
+      400,
+      18
+    ],
+    [
+      "Valeriana officinalis",
+      "Valeriana 300mg Sundown",
+      300,
+      300,
+      16
+    ],
+    [
+      "Melissa (Erva-cidreira)",
+      "Melissa 300mg Extrato",
+      300,
+      600,
+      15
+    ],
+    [
+      "5-HTP",
+      "5-HTP 50mg Now (Griffonia)",
+      50,
+      100,
+      32
+    ],
+    [
+      "L-Triptofano",
+      "Triptofano 500mg Growth",
+      500,
+      500,
+      26
+    ],
+    [
+      "L-Tirosina",
+      "Tirosina 500mg Now",
+      500,
+      500,
+      18
+    ],
+    [
+      "Fosfatidilserina 100mg",
+      "PS 100mg Now",
+      100,
+      200,
+      52
+    ],
+    [
+      "Ginkgo biloba 60mg",
+      "Ginkgo 60mg Sundown",
+      60,
+      120,
+      22
+    ],
+    [
+      "Panax Ginseng",
+      "Ginseng 200mg Equaliv",
+      200,
+      400,
+      28
+    ],
+    [
+      "Vitamina B12 Metilcobalamina",
+      "B12 1000mcg Now (1mg)",
+      1,
+      1,
+      16
+    ],
+    [
+      "Metilfolato",
+      "Folato 400mcg Metilfolato",
+      0.4,
+      0.4,
+      18
+    ],
+    [
+      "Vitamina C",
+      "Vit C 500mg Sundown",
+      500,
+      500,
+      10
+    ],
+    [
+      "Selênio 100mcg",
+      "Selênio 100mcg Now (0.1mg)",
+      0.1,
+      0.1,
+      12
+    ],
+    [
+      "Berberina 500mg",
+      "Berberina 500mg Now",
+      500,
+      500,
+      38
+    ],
+    [
+      "Ácido Alfa-Lipoico",
+      "ALA 300mg Now",
+      300,
+      300,
+      28
+    ],
+    [
+      "Beta-Alanina (sub Camomila)",
+      "Camomila 400mg",
+      400,
+      400,
+      12
+    ],
+    [
+      "Lavanda Silexan 80mg",
+      "Lavanda 80mg Silexan",
+      80,
+      80,
+      42
+    ],
+    [
+      "EGCG 200mg",
+      "EGCG 200mg Green Tea",
+      200,
+      200,
+      22
+    ],
+    [
+      "Reishi 500mg",
+      "Reishi 500mg Ganoderma",
+      500,
+      500,
+      26
+    ],
+    [
+      "Centella/Gotu Kola 400mg",
+      "Gotu Kola 400mg Now",
+      400,
+      400,
+      18
+    ],
+    [
+      "L-Carnitina 500mg",
+      "Carnitina 500mg Growth",
+      500,
+      500,
+      22
+    ],
+    [
+      "Vitamina E 200UI",
+      "Vit E 200UI Sundown (134mg)",
+      134,
+      134,
+      14
+    ],
+    [
+      "Cromo 200mcg",
+      "Cromo 200mcg Picolinato (0.2mg)",
+      0.2,
+      0.2,
+      14
+    ],
+    [
+      "Erva São João 300mg",
+      "Hiperico 300mg 0,3% hipericina",
+      300,
+      300,
+      24
+    ],
+    [
+      "Kava Kava 150mg",
+      "Kava 150mg 30% kavalactonas",
+      150,
+      150,
+      36
+    ],
+    [
+      "Piperina 5mg",
+      "BioPerine 5mg (95% piperina)",
+      5,
+      5,
+      16
+    ],
+    [
+      "Magnésio Dimalato 200mg",
+      "Mg Dimalato 200mg puro (1000mg sal)",
+      200,
+      200,
+      26
+    ],
+    [
+      "Espirulina 500mg",
+      "Espirulina 500mg Puravita",
+      500,
+      1000,
+      18
+    ],
+    [
+      "Creatina Mono 3g (porcao)",
+      "Creatina 3000mg Growth (3g)",
+      3000,
+      3000,
+      22
+    ],
+    [
+      "Probiótico 10B",
+      "L. rhamnosus GG 10B CFU Culturelle",
+      0.1,
+      0.1,
+      48
+    ],
+    [
+      "Vitamina K2 MK-7 100mcg",
+      "K2 100mcg Now (0.1mg)",
+      0.1,
+      0.1,
+      32
+    ],
+    [
+      "Colina Bitartrato 250mg",
+      "Colina 250mg Now",
+      250,
+      500,
+      20
+    ]
+  ]
+}

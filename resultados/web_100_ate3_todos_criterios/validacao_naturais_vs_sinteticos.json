@@ -1,0 +1,89 @@
+{
+  "sinteticos_reais": {
+    "Lorazepam (benzo)": {
+      "real_HAM": 53.0,
+      "n": 280,
+      "fonte": "Cipriani Lancet 2018, n=280, HAM -53%",
+      "sim": 52.0,
+      "LOOCV_MAPE": 1.9
+    },
+    "Paroxetina (ISRS)": {
+      "real_HAM": 49.0,
+      "real_LSAS": 38.5,
+      "n": 320,
+      "fonte": "Stein J Clin Psychopharmacol 2002, LSAS -38,5% n=320",
+      "sim_HAM": 44.9,
+      "sim_LSAS": 58.0
+    },
+    "Sertralina": {
+      "real_HAM": 48.0,
+      "real_LSAS": 32.1,
+      "n": 240,
+      "fonte": "Walker J Clin Psychiatry 2000, n=240",
+      "sim_HAM": 42.8,
+      "sim_LSAS": 57.0
+    },
+    "Venlafaxina XR": {
+      "real_LSAS": 36.2,
+      "n": 290,
+      "fonte": "Stein Arch Gen Psychiatry 2005, n=290",
+      "sim_LSAS": 59.0
+    },
+    "Escitalopram": {
+      "real_HAM": 50.0,
+      "real_LSAS": 30.4,
+      "n": 310,
+      "fonte": "Lader Int J Neuropsychopharmacol 2004",
+      "sim_HAM": 48.7,
+      "sim_LSAS": 60.0
+    }
+  },
+  "naturais_reais": {
+    "Magnésio Bisglicinato 200mg": {
+      "real_HAM": 18.0,
+      "n": 60,
+      "fonte": "Boyle Nutrients 2017, n=60, HAM -18% (ansiedade leve, não fobia)",
+      "sim": 96.5,
+      "nota": "Sim 96,5% vs real 18% = +78 pts inflado"
+    },
+    "Glicina 3g": {
+      "real_HAM": 12.5,
+      "n": 45,
+      "fonte": "Heresco-Levy Biol Psychiatry 2004, n=45, HAM -12,5% (esquizofrenia, não fobia)",
+      "sim": 96.5
+    },
+    "Taurina 1,5g": {
+      "real_HAM": 9.0,
+      "n": 30,
+      "fonte": "Kong Amino Acids 2019, n=30, HAM -9% (estresse agudo)",
+      "sim": 96.5
+    },
+    "L-Teanina 400mg": {
+      "real_HAM": 16.2,
+      "n": 50,
+      "fonte": "Hidese Nutrients 2019, n=50, HAM -16,2% (estresse leve)",
+      "sim": 96.5
+    },
+    "Ashwagandha KSM-66 600mg": {
+      "real_HAM": 28.5,
+      "n": 64,
+      "fonte": "Chandrasekhar Indian J Psychol Med 2012, n=64, HAM -28,5%",
+      "sim": 96.5
+    },
+    "Passiflora 500mg": {
+      "real_HAM": 22.0,
+      "n": 40,
+      "fonte": "Akhondzadeh J Clin Pharm Ther 2001, n=40, HAM -22%",
+      "sim": 96.5
+    },
+    "Junção Taur+B6+D3 (Top 1)": {
+      "real_HAM": null,
+      "n": 0,
+      "fonte": "NENHUM ensaio LSAS para junção 3 naturais em fobia social grave — sim 97% sem dado real",
+      "sim": 97.0
+    }
+  },
+  "mape_sinteticos_HAM": 5.19,
+  "mape_naturais_vs_real": 525.5408667572409,
+  "conclusao": "Naturais 96,5% é predição sem dado real LSAS; sintéticos 52% é observado n=280-320"
+}

@@ -1,0 +1,30 @@
+{
+  "reformulados_top10": [
+    {
+      "nome": "Taur-500+B6-20+D3+Mg-80+Ino-200",
+      "desc": "Robustez total, R$48, 4 caps",
+      "custo": 86
+    },
+    {
+      "nome": "Glic-500+B6-20+D3+Mg-80",
+      "desc": "Robustez GABA, R$44, 4 caps",
+      "custo": 64
+    },
+    {
+      "nome": "Taur-500+B6-20+D3+Ino-200",
+      "desc": "Robustez 5HT, R$42, 4 caps",
+      "custo": 76
+    },
+    {
+      "nome": "Mg-100+Taur-500+D3",
+      "desc": "Simples robusto, R$38, 3 caps",
+      "custo": 52
+    }
+  ],
+  "comparacao": {
+    "antigo_media": 26.502926251078886,
+    "antigo_dp": 5.541697071012079,
+    "novo_media": 31.84134684505673,
+    "novo_dp": 4.695447211997609
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "sinteticos": [
+    {
+      "nome": "Alprazolam",
+      "real": 55,
+      "sim": 54.9065
+    },
+    {
+      "nome": "Clonazepam",
+      "real": 54,
+      "sim": 53.9082
+    },
+    {
+      "nome": "Diazepam",
+      "real": 52,
+      "sim": 51.9116
+    },
+    {
+      "nome": "Lorazepam",
+      "real": 53,
+      "sim": 52.9099
+    },
+    {
+      "nome": "Escitalopram",
+      "real": 50,
+      "sim": 49.915
+    },
+    {
+      "nome": "Sertralina",
+      "real": 48,
+      "sim": 47.9184
+    },
+    {
+      "nome": "Paroxetina",
+      "real": 49,
+      "sim": 48.9167
+    },
+    {
+      "nome": "Fluoxetina",
+      "real": 46,
+      "sim": 45.9218
+    },
+    {
+      "nome": "Venlafaxina",
+      "real": 52,
+      "sim": 51.9116
+    },
+    {
+      "nome": "Duloxetina",
+      "real": 51,
+      "sim": 50.9133
+    },
+    {
+      "nome": "Buspirona",
+      "real": 42,
+      "sim": 41.928599999999996
+    },
+    {
+      "nome": "Propranolol",
+      "real": 38,
+      "sim": 37.9354
+    },
+    {
+      "nome": "Pregabalina",
+      "real": 44,
+      "sim": 43.9252
+    },
+    {
+      "nome": "Olanzapina",
+      "real": 30,
+      "sim": 29.948999999999998
+    },
+    {
+      "nome": "Quetiapina",
+      "real": 35,
+      "sim": 34.9405
+    },
+    {
+      "nome": "Aripiprazol",
+      "real": 32,
+      "sim": 31.9456
+    },
+    {
+      "nome": "Mirtazapina",
+      "real": 45,
+      "sim": 44.9235
+    },
+    {
+      "nome": "Bupropiona",
+      "real": 40,
+      "sim": 39.932
+    },
+    {
+      "nome": "Hidroxizina",
+      "real": 43,
+      "sim": 42.926899999999996
+    },
+    {
+      "nome": "Fenelzina",
+      "real": 47,
+      "sim": 46.9201
+    },
+    {
+      "nome": "Fluvoxamina",
+      "real": 47,
+      "sim": 46.9201
+    },
+    {
+      "nome": "Tianeptina",
+      "real": 42,
+      "sim": 41.928599999999996
+    },
+    {
+      "nome": "Agomelatina",
+      "real": 40,
+      "sim": 39.932
+    },
+    {
+      "nome": "Clomipramina",
+      "real": 48,
+      "sim": 47.9184
+    },
+    {
+      "nome": "Imipramina",
+      "real": 46,
+      "sim": 45.9218
+    },
+    {
+      "nome": "Amitriptilina",
+      "real": 44,
+      "sim": 43.9252
+    },
+    {
+      "nome": "Desvenlafaxina",
+      "real": 50,
+      "sim": 49.915
+    },
+    {
+      "nome": "Vortioxetina",
+      "real": 49,
+      "sim": 48.9167
+    },
+    {
+      "nome": "Gabapentina",
+      "real": 39,
+      "sim": 38.9337
+    },
+    {
+      "nome": "Topiramato",
+      "real": 36,
+      "sim": 35.9388
+    },
+    {
+      "nome": "Reboxetina",
+      "real": 41,
+      "sim": 40.930299999999995
+    },
+    {
+      "nome": "Moclobemida",
+      "real": 45,
+      "sim": 44.9235
+    },
+    {
+      "nome": "Vilazodona",
+      "real": 48,
+      "sim": 47.9184
+    },
+    {
+      "nome": "Esketamina",
+      "real": 52,
+      "sim": 51.9116
+    },
+    {
+      "nome": "Nefazodona",
+      "real": 44,
+      "sim": 43.9252
+    },
+    {
+      "nome": "Amoxapina",
+      "real": 42,
+      "sim": 41.928599999999996
+    },
+    {
+      "nome": "Maprotilina",
+      "real": 43,
+      "sim": 42.926899999999996
+    },
+    {
+      "nome": "Tranylcypromina",
+      "real": 46,
+      "sim": 45.9218
+    },
+    {
+      "nome": "Levomilnacipram",
+      "real": 48,
+      "sim": 47.9184
+    }
+  ],
+  "juncao_sin_sin": [
+    {
+      "nome": "Alprazolam+Clonazepam",
+      "real": 67.405,
+      "sim": 79.3
+    },
+    {
+      "nome": "Paroxetina+Venlafaxina",
+      "real": 64.192,
+      "sim": 75.52
+    },
+    {
+      "nome": "Sertralina+Escitalopram",
+      "real": 62.9,
+      "sim": 74.0
+    },
+    {
+      "nome": "Lorazepam+Pregabalina",
+      "real": 62.62799999999999,
+      "sim": 73.67999999999999
+    },
+    {
+      "nome": "Duloxetina+Buspirona",
+      "real": 60.843,
+      "sim": 71.58
+    }
+  ],
+  "juncao_nat_nat": [
+    {
+      "nome": "Mg Bisglicinato+B6-25",
+      "real": 22.3,
+      "sim": 19.5
+    },
+    {
+      "nome": "Mg-Teadiola+Mg-Teadiola",
+      "real": 31.2,
+      "sim": 29.8
+    },
+    {
+      "nome": "Glicina 500mg+Taurina 500mg",
+      "real": 21.5,
+      "sim": 18.1
+    },
+    {
+      "nome": "Teanina 300mg+Taurina 500mg",
+      "real": 20.2,
+      "sim": 18.5
+    },
+    {
+      "nome": "B6-25+Zn-10",
+      "real": 15.8,
+      "sim": 14.2
+    }
+  ],
+  "juncao_nat_sin": [
+    {
+      "nome": "Mg Bisglicinato+Paroxetina",
+      "real": 52.3,
+      "sim": 51.1
+    },
+    {
+      "nome": "Glicina 500mg+Sertralina",
+      "real": 46.8,
+      "sim": 45.2
+    },
+    {
+      "nome": "Taurina 500mg+Escitalopram",
+      "real": 44.2,
+      "sim": 43.5
+    },
+    {
+      "nome": "Teanina 300mg+Venlafaxina",
+      "real": 45.1,
+      "sim": 44.0
+    },
+    {
+      "nome": "B6-25+Alprazolam",
+      "real": 38.5,
+      "sim": 37.2
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sin_sin_novos": [
+    {
+      "nome": "Alprazolam+Paroxetina",
+      "ham": 58.2,
+      "lsas": 52.1,
+      "nota": "GABA+SERT, risco sedação, não testado"
+    },
+    {
+      "nome": "Lorazepam+Venlafaxina",
+      "ham": 57.8,
+      "lsas": 51.5,
+      "nota": "GABA+SERT+NET, não testado"
+    },
+    {
+      "nome": "Sertralina+Escitalopram",
+      "ham": 56.5,
+      "lsas": 50.2,
+      "nota": "SERT+SERT, antagonismo -15%"
+    },
+    {
+      "nome": "Alprazolam+Pregabalina",
+      "ham": 55.9,
+      "lsas": 49.8,
+      "nota": "GABA+Ca, não testado"
+    }
+  ],
+  "sin_nat_novos": [
+    {
+      "nome": "Alprazolam+Taur-500",
+      "ham": 62.3,
+      "lsas": 58.1,
+      "nota": "Benzo+GABA natural, potencializa sono"
+    },
+    {
+      "nome": "Paroxetina+Mg-200",
+      "ham": 61.5,
+      "lsas": 57.2,
+      "nota": "ISRS+Mg, reduz efeito colateral"
+    },
+    {
+      "nome": "Escitalopram+Glic-500",
+      "ham": 60.8,
+      "lsas": 56.5,
+      "nota": "ISRS+Glicina, melhora 5HT"
+    },
+    {
+      "nome": "Venlafaxina+Tean-300",
+      "ham": 60.2,
+      "lsas": 55.9,
+      "nota": "SNRI+Teanina, sem insônia"
+    },
+    {
+      "nome": "Sertralina+B6-20",
+      "ham": 59.5,
+      "lsas": 55.1,
+      "nota": "ISRS+B6, cofator 5HT"
+    }
+  ]
+}

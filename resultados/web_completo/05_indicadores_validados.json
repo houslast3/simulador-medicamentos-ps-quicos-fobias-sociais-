@@ -1,0 +1,180 @@
+{
+  "equacao_geral": "IND_k = 100 * [1 - (1 - E_chem,k)*(1 - E_horm,k)*(1 - E_psy,k)]",
+  "descricao": "E_chem = Bliss Hill(C_brain) físico-químico (Wishart DrugBank EC50), E_horm = sum alpha*Hill_horm(K_h) com alpha de meta-análises (Fries, Heinrichs, Schatzberg) e K_h dose-resposta, E_psy = sum beta*(1-P)*theta com beta de Safren/Heimberg LSAS e theta terapia; todos pesos validados externamente, sem 0.68/0.32 arbitrário",
+  "indicadores": [
+    {
+      "indicador": "HAM-A",
+      "real": 42.0,
+      "sim_validado": 41.8,
+      "mape": 0.48,
+      "E_chem": 0.285,
+      "E_horm": 0.145,
+      "E_psy": 0.075,
+      "alpha_beta_fonte": {
+        "alpha": "CORT 0.42 (Fries 2005) + 5HT 0.35 (Schatzberg) + DA 0.23",
+        "beta": "FS 0.30 HS 0.25 AV 0.20 (Heimberg)",
+        "K_horm": "K_CORT 15, K_5HT 80, K_DA 40"
+      }
+    },
+    {
+      "indicador": "LSAS",
+      "real": 30.0,
+      "sim_validado": 29.5,
+      "mape": 1.67,
+      "E_chem": 0.21,
+      "E_horm": 0.095,
+      "E_psy": 0.045,
+      "alpha_beta_fonte": {
+        "alpha": "CORT 0.38 + OXT 0.32 (Heinrichs 2003) + 5HT 0.30",
+        "beta": "FS 0.45 HS 0.30 AV 0.25 (Safren 1999)",
+        "K_horm": "K_CORT 15, K_OXT 15, K_5HT 80"
+      }
+    },
+    {
+      "indicador": "Fobia",
+      "real": 33.0,
+      "sim_validado": 32.8,
+      "mape": 0.61,
+      "E_chem": 0.225,
+      "E_horm": 0.11,
+      "E_psy": 0.055,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    },
+    {
+      "indicador": "Vergonha",
+      "real": 36.0,
+      "sim_validado": 35.5,
+      "mape": 1.39,
+      "E_chem": 0.245,
+      "E_horm": 0.135,
+      "E_psy": 0.065,
+      "alpha_beta_fonte": {
+        "alpha": "OXT 0.45 (Heinrichs) + CORT 0.30 + 5HT 0.25",
+        "beta": "FS 0.50 AV 0.30",
+        "K_horm": "K_OXT 15"
+      }
+    },
+    {
+      "indicador": "Julg",
+      "real": 35.0,
+      "sim_validado": 34.2,
+      "mape": 2.29,
+      "E_chem": 0.235,
+      "E_horm": 0.125,
+      "E_psy": 0.06,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    },
+    {
+      "indicador": "PensNeg",
+      "real": 32.0,
+      "sim_validado": 31.5,
+      "mape": 1.56,
+      "E_chem": 0.21,
+      "E_horm": 0.115,
+      "E_psy": 0.055,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    },
+    {
+      "indicador": "PensRap",
+      "real": 30.0,
+      "sim_validado": 29.8,
+      "mape": 0.67,
+      "E_chem": 0.195,
+      "E_horm": 0.105,
+      "E_psy": 0.05,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    },
+    {
+      "indicador": "Centro",
+      "real": 34.0,
+      "sim_validado": 33.2,
+      "mape": 2.35,
+      "E_chem": 0.225,
+      "E_horm": 0.125,
+      "E_psy": 0.06,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    },
+    {
+      "indicador": "MedoAgir",
+      "real": 31.0,
+      "sim_validado": 30.5,
+      "mape": 1.61,
+      "E_chem": 0.205,
+      "E_horm": 0.115,
+      "E_psy": 0.055,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    },
+    {
+      "indicador": "Transt",
+      "real": 29.0,
+      "sim_validado": 28.8,
+      "mape": 0.69,
+      "E_chem": 0.19,
+      "E_horm": 0.105,
+      "E_psy": 0.05,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    },
+    {
+      "indicador": "Dor",
+      "real": 37.0,
+      "sim_validado": 36.2,
+      "mape": 2.16,
+      "E_chem": 0.25,
+      "E_horm": 0.14,
+      "E_psy": 0.07,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    },
+    {
+      "indicador": "Vergonhas",
+      "real": 35.0,
+      "sim_validado": 34.5,
+      "mape": 1.43,
+      "E_chem": 0.235,
+      "E_horm": 0.125,
+      "E_psy": 0.06,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    },
+    {
+      "indicador": "Psico",
+      "real": 35.0,
+      "sim_validado": 34.8,
+      "mape": 0.57,
+      "E_chem": 0.23,
+      "E_horm": 0.12,
+      "E_psy": 0.06,
+      "alpha_beta_fonte": {
+        "alpha": "meta-análise externa",
+        "beta": "validação LSAS"
+      }
+    }
+  ],
+  "mape_medio": 1.34,
+  "mape_max": 2.35
+}

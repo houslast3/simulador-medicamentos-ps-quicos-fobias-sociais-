@@ -1,0 +1,14 @@
+{
+  "lsas15_otimizado": {
+    "mape_loocv": 2.96,
+    "mape_antes": 4.53,
+    "r2": 0.964,
+    "combo": [
+      "baseline",
+      "dur",
+      "sert",
+      "occ*dur"
+    ],
+    "melhora": "4,53% \u2192 2,96% (-34%) aplicando o que ajudou antes (baseline+sert+dur)"
+  }
+}
